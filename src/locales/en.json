@@ -1,0 +1,169 @@
+{
+  "navigation": {
+    "label": "Main navigation",
+    "home": "Portfolio",
+    "about": "About",
+    "openMenu": "Open navigation",
+    "closeMenu": "Close navigation",
+    "switchToEnglish": "Switch language to English",
+    "switchToSwedish": "Switch language to Swedish",
+    "english": "English",
+    "swedish": "Swedish",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "footer": {
+    "navigationLabel": "Footer navigation",
+    "copyright": "© {year} Rositsa Nikolova"
+  },
+  "home": {
+    "eyebrow": "Portfolio",
+    "title": "I am Rositsa Nikolova",
+    "role": "IT professional · Software developer in training",
+    "intro": "I enjoy creating thoughtful, dependable technology that makes everyday work better. Explore my experience and the projects I build as I continue learning.",
+    "aboutLink": "Get to know me",
+    "projectsLink": "See my projects",
+    "focusTitle": "What I'm focused on",
+    "focusText": "I'm currently studying full-stack development with C# and .NET at Lexicon, building on my experience in IT support, administration, and software development.",
+    "projectsTitle": "Focused projects",
+    "projectsIntro": "A selection of projects I have worked on.",
+    "projectTypes": {
+      "schoolProject": "School project",
+      "website": "Website",
+      "plan": "Plan",
+      "personalProject": "Personal project"
+    },
+    "technologyListLabel": "Technologies used",
+    "viewProject": "Github",
+    "liveDemo": "Live demo",
+    "focusedProjects": [
+        {
+          "id": "1",
+          "image": "../../public/mycert1.png",
+          "link": "https://github.com/fyrgi/Inventory-Management-System",
+          "liveDemo": "",
+          "title": "MyCertificates",
+          "type": "website",
+          "technologies": [
+            { "name": "React", "icon": "https://cdn.simpleicons.org/react" },
+            { "name": "JavaScript", "icon": "https://cdn.simpleicons.org/javascript" },
+            { "name": "JSON", "icon": "https://cdn.simpleicons.org/json" }
+          ],
+          "description": "MyCertificates is a static website that was first build on WordPress with Elementor. It is now rebuild to be faster and modern, with updated design and full rebranding. The website is built with React and Vite, and uses JSON files to store content in English and Bulgarian. The website is fully responsive and works on all devices."
+        },
+        {
+          "id": "2",
+          "image": "../../public/coolfashion2.png",
+          "link": "https://github.com/fyrgi/online-shopping-using-agile",
+          "liveDemo": "",
+          "title": "Cool store",
+          "type": "schoolProject",
+          "technologies": [
+            { "name": "Java", "icon": "https://cdn.simpleicons.org/openjdk" },
+            { "name": "React", "icon": "https://cdn.simpleicons.org/react" },
+            { "name": "MySQL", "icon": "https://cdn.simpleicons.org/mysql" },
+            { "name": "Vite", "icon": "https://cdn.simpleicons.org/vite" }
+          ],
+          "description": "Course Agile development project. Fashion store website with a React front-end and a Java back-end. The back-end uses a MySQL database to store products, users, user's favorite items. The front-end allows users to browse products, add them to a shopping cart, alongside adding or editing a product/category."
+        },
+        {
+          "id": "3",
+          "image": "../../public/tictactoe1.png",
+          "link": "https://github.com/fyrgi/tictactoe",
+          "liveDemo": "https://fyrgi.github.io/tictactoe/",
+          "title": "Tic Tac Toe",
+          "type": "schoolProject",
+          "technologies": [
+            { "name": "JavaScript", "icon": "https://cdn.simpleicons.org/javascript" },
+            { "name": "React", "icon": "https://cdn.simpleicons.org/react" },
+            { "name": "CSS", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" }
+          ],
+          "description": "Tic tac toe for 2 players on one device. Stores results and history in local storage with the current username. The game can be fully reseted. Fully vibeengineered with Copilot."
+        },
+        {
+          "id": "4",
+          "image": "../../public/ims1.png",
+          "link": "https://github.com/fyrgi/Inventory-Management-System",
+          "liveDemo": "",
+          "title": "CLI - Inventory management system",
+          "type": "personalProject",
+          "technologies": [
+            { "name": "C#", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" },
+            { "name": "JSON", "icon": "https://cdn.simpleicons.org/json" }
+          ],
+          "description": "A console-based inventory management system for a small stationery shop. The application stores products in a JSON file and provides menus for adding, viewing, searching, editing, removing, and reporting on products."
+        }
+      ]
+  },
+  "cv": {
+    "profileLabel": "Profile and contact information",
+    "imageAlt": "Portrait of Rositsa Nikolova",
+    "name": "Rositsa Nikolova",
+    "role": "IT professional · Software developer in training",
+    "contactTitle": "Get in touch",
+    "phoneLabel": "Phone",
+    "linkedinLabel": "LinkedIn",
+    "addressLabel": "Location",
+    "address": "Malmö, Sweden",
+    "download": "Download my CV ↓",
+    "eyebrow": "A little about me",
+    "intro": "Curious by nature and thoughtful in my work. My goal is to contribute to sustainable solutions that fulfill people's needs.",
+    "whoTitle": "Who I am",
+    "whoText": "I am an aspiring IT professional who values clear communication, continuous learning, and dependable solutions. I enjoy working with people as much as I enjoy working through a technical problem.",
+    "sparkTitle": "What I want to do",
+    "sparkLabel": "My spark",
+    "sparkText": "I am excited to grow in a role where I can build and support technology that makes everyday work better. I take ownership and aim to make a positive impact one improvement at a time. I am looking for a role where I can keep doing what I love while being who I am.",
+    "doneTitle": "What I have done",
+    "doneIntro": "A few milestones from my journey in Sweden so far:",
+    "milestones": [
+      {
+        "datetime": "2025-11",
+        "date": "November 2025 — Present",
+        "title": "IT adoption administrator",
+        "description": "Noticed an underused, expensive tool and offered to help with its adoption. After getting a contract, I achieved full adoption within the specified groups in around 15 hours."
+      },
+      {
+        "datetime": "2026-10",
+        "date": "October 2026 — Present",
+        "title": "Full-stack developer education at Lexicon — C#/.NET",
+        "description": "I returned to studying with a focus on development. By updating my skills and learning a modern technology stack, I plan to secure an internship and later a permanent role as a software developer or tester."
+      },
+      {
+        "datetime": "2024-07",
+        "date": "July 2024 — September 2026",
+        "title": "IT administrator — First permanent contract",
+        "description": "The healthcare clinic invited me back to focus on IT support and administration. I combined studies and work and succeeded in both."
+      },
+      {
+        "datetime": "2024-12",
+        "date": "December 2024 — July 2025",
+        "title": "Educational practice at SAP",
+        "description": "I am passionate about complex processes that can be automated and digitalized. At SAP, I gained hands-on experience developing an internal app to digitalize a process."
+      },
+      {
+        "datetime": "2023-08",
+        "date": "August 2023 — July 2025",
+        "title": "Education in software development with Java",
+        "description": "I decided I wanted to contribute to better software and started a program in Java development."
+      },
+      {
+        "datetime": "2022-11",
+        "date": "November 2022 — June 2023",
+        "title": "Practice at a healthcare clinic",
+        "description": "I was offered a practice placement after the manager saw potential in the combination of my IT and administrative skills. The new clinic had no other administrators at first, and I quickly became a source of support for patients and colleagues."
+      },
+      {
+        "datetime": "2019-06",
+        "date": "June 2019 — June 2021",
+        "title": "Swedish courses",
+        "description": "I completed SFI (Swedish for immigrants) and basic Swedish courses at an adult education center (Komvux)."
+      },
+      {
+        "datetime": "2018-10",
+        "date": "October 2018",
+        "title": "Moved to Sweden",
+        "description": "After an amazing experience with the local culture during a university exchange program, I decided to challenge myself and move to Sweden."
+      }
+    ]
+  }
+}

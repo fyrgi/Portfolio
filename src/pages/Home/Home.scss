@@ -1,0 +1,117 @@
+section {
+  margin: 0;
+  padding: 0;
+}
+
+.portfolio-page {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  color: var(--cv-ink);
+  background: var(--cv-paper);
+  box-shadow: 0 16px 48px rgb(31 47 61 / 10%);
+}
+
+.portfolio-page__hero,
+.portfolio-page__focus,
+.portfolio-page__projects {
+  padding: clamp(2rem, 7vw, 3.0rem);
+}
+
+.portfolio-page__hero {
+  border-bottom: 1px solid var(--cv-timeline);
+}
+
+.portfolio-page__eyebrow {
+  margin: 0 0 1rem;
+  color: var(--cv-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.portfolio-page__hero h1 {
+  margin: 0 0 0.75rem;
+  color: var(--cv-ink);
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.portfolio-page__role {
+  margin: 0 0 1.5rem;
+  color: var(--cv-accent);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.portfolio-page__intro,
+.portfolio-page__focus p {
+  max-width: 42rem;
+  color: var(--cv-muted);
+}
+
+.portfolio-page__intro {
+  margin: 0 0 1rem;
+  font-size: 1.05rem;
+}
+
+.portfolio-page__link {
+  display: inline-block;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--cv-accent);
+  color: var(--cv-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.portfolio-page__link:hover {
+  color: var(--cv-hover);
+}
+
+.portfolio-page__link:focus-visible {
+  outline: 3px solid var(--cv-accent);
+  outline-offset: 3px;
+}
+
+.portfolio-page__link--secondary {
+  margin-left: 0.75rem;
+}
+
+.portfolio-page__focus h2 {
+  margin: 0 0 0.75rem;
+  color: var(--cv-ink);
+  font-size: 1.5rem;
+}
+
+.portfolio-page__focus p {
+  margin: 0;
+}
+
+.portfolio-page__projects {
+  scroll-margin-top: 1.5rem;
+  border-top: 1px solid var(--cv-timeline);
+}
+
+@media (max-width: 420px) {
+  .portfolio-page__link--secondary {
+    margin-top: 0.75rem;
+    margin-left: 0;
+  }
+}
+
+.portfolio-page__projects h2 {
+  margin: 0 0 0.75rem;
+  color: var(--cv-ink);
+  font-size: 1.5rem;
+}
+
+.portfolio-page__projects > p {
+  margin: 0 0 1.5rem;
+  color: var(--cv-muted);
+}
+
+.portfolio-page__projects .project-grid {
+  margin-top: 2rem;
+}

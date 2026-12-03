@@ -1,0 +1,169 @@
+{
+  "navigation": {
+    "label": "Huvudmeny",
+    "home": "Portfolio",
+    "about": "Om mig",
+    "openMenu": "Öppna navigering",
+    "closeMenu": "Stäng navigering",
+    "switchToEnglish": "Byt språk till engelska",
+    "switchToSwedish": "Byt språk till svenska",
+    "english": "Engelska",
+    "swedish": "Svenska",
+    "switchToLight": "Byt till ljust tema",
+    "switchToDark": "Byt till mörkt tema"
+  },
+  "footer": {
+    "navigationLabel": "Sidfotsmeny",
+    "copyright": "© {year} Rositsa Nikolova"
+  },
+  "home": {
+    "eyebrow": "Portfolio",
+    "title": "Jag är Rositsa Nikolova",
+    "role": "IT-proffs · Blivande mjukvaruutvecklare",
+    "intro": "Jag tycker om att skapa genomtänkt och pålitlig teknik som gör vardagen enklare. Utforska min erfarenhet och de projekt jag bygger medan jag fortsätter att lära mig.",
+    "aboutLink": "Lär känna mig",
+    "projectsLink": "Se mina projekt",
+    "focusTitle": "Det här fokuserar jag på",
+    "focusText": "Just nu studerar jag fullstackutveckling med C# och .NET på Lexicon. Jag bygger vidare på min erfarenhet av IT-support, administration och mjukvaruutveckling.",
+    "projectsTitle": "Utvalda projekt",
+    "projectsIntro": "Ett urval av projekt som jag har arbetat med.",
+    "projectTypes": {
+      "schoolProject": "Skolprojekt",
+      "website": "Webbplats",
+      "plan": "Plan",
+      "personalProject": "Personligt projekt"
+    },
+    "technologyListLabel": "Tekniker som används",
+    "viewProject": "GitHub",
+    "liveDemo": "Live demo",
+    "focusedProjects": [
+        {
+          "id": "1",
+          "image": "../../public/mycert1.png",
+          "link": "https://github.com/fyrgi/Inventory-Management-System",
+          "liveDemo": "",
+          "title": "MyCertificates",
+          "type": "website",
+          "technologies": [
+            { "name": "React", "icon": "https://cdn.simpleicons.org/react" },
+            { "name": "JavaScript", "icon": "https://cdn.simpleicons.org/javascript" },
+            { "name": "JSON", "icon": "https://cdn.simpleicons.org/json" }
+          ],
+          "description": "MyCertificates är en statisk webbplats som ursprungligen byggdes i WordPress med Elementor. Den har nu byggts om för att bli snabbare och modernare, med en uppdaterad design och ett helt nytt varumärke. Webbplatsen är byggd med React och Vite och använder JSON-filer för att lagra innehåll på engelska och bulgariska. Den är helt responsiv och fungerar på alla enheter."
+        },
+        {
+          "id": "2",
+          "image": "../../public/coolfashion2.png",
+          "link": "https://github.com/fyrgi/online-shopping-using-agile",
+          "liveDemo": "",
+          "title": "Cool store",
+          "type": "schoolProject",
+          "technologies": [
+            { "name": "Java", "icon": "https://cdn.simpleicons.org/openjdk" },
+            { "name": "React", "icon": "https://cdn.simpleicons.org/react" },
+            { "name": "MySQL", "icon": "https://cdn.simpleicons.org/mysql" },
+            { "name": "Vite", "icon": "https://cdn.simpleicons.org/vite" }
+          ],
+          "description": "Kursprojekt i agil utveckling. Webbplats för en modemarknad med en React-front end och en Java-backend. Backenden använder en MySQL-databas för att lagra produkter, användare och användarnas favoritartiklar. Frontenden låter användare bläddra bland produkter, lägga dem i en kundvagn samt lägga till eller redigera en produkt/kategori."
+        },
+        {
+          "id": "3",
+          "image": "../../public/tictactoe1.png",
+          "link": "https://github.com/fyrgi/tictactoe",
+          "liveDemo": "https://fyrgi.github.io/tictactoe/",
+          "title": "Tic Tac Toe",
+          "type": "schoolProject",
+          "technologies": [
+            { "name": "JavaScript", "icon": "https://cdn.simpleicons.org/javascript" },
+            { "name": "React", "icon": "https://cdn.simpleicons.org/react" },
+            { "name": "CSS", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" }
+          ],
+          "description": "Tic-tac-toe för två spelare på samma enhet. Sparar resultat och historik i local storage tillsammans med det aktuella användarnamnet. Spelet kan återställas helt. Helt vibeutvecklat med Copilot."
+        },
+        {
+          "id": "4",
+          "image": "../../public/ims1.png",
+          "link": "https://github.com/fyrgi/Inventory-Management-System",
+          "liveDemo": "",
+          "title": "CLI - Lagerhanteringssystem",
+          "type": "personalProject",
+          "technologies": [
+            { "name": "C#", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" },
+            { "name": "JSON", "icon": "https://cdn.simpleicons.org/json" }
+          ],
+          "description": "Ett kommandoradsbaserat lagerhanteringssystem för en liten pappers- och kontorsvarubutik. Applikationen lagrar produkter i en JSON-fil och erbjuder menyer för att lägga till, visa, söka, redigera, ta bort och rapportera produkter."
+        }
+      ]
+  },
+  "cv": {
+    "profileLabel": "Profil och kontaktuppgifter",
+    "imageAlt": "Porträtt av Rositsa Nikolova",
+    "name": "Rositsa Nikolova",
+    "role": "IT-proffs · Blivande mjukvaruutvecklare",
+    "contactTitle": "Kontakta mig",
+    "phoneLabel": "Telefon",
+    "linkedinLabel": "LinkedIn",
+    "addressLabel": "Plats",
+    "address": "Malmö, Sverige",
+    "download": "Ladda ner mitt CV ↓",
+    "eyebrow": "Lite om mig",
+    "intro": "Jag är nyfiken av naturen och eftertänksam i mitt arbete. Mitt mål är att bidra till hållbara lösningar som möter människors behov.",
+    "whoTitle": "Vem är jag?",
+    "whoText": "Jag är en blivande IT-specialist som värdesätter tydlig kommunikation, kontinuerligt lärande och pålitliga lösningar. Jag tycker lika mycket om att samarbeta med människor som att lösa tekniska problem.",
+    "sparkTitle": "Vad vill jag göra?",
+    "sparkLabel": "Min drivkraft",
+    "sparkText": "Jag ser fram emot att utvecklas i en roll där jag får bygga och stödja teknik som gör vardagens arbete bättre. Jag tar ansvar och vill bidra positivt, en förbättring i taget. Jag söker en roll där jag kan fortsätta göra det jag tycker om och samtidigt vara mig själv.",
+    "doneTitle": "Vad har jag gjort?",
+    "doneIntro": "Några viktiga milstolpar på min resa i Sverige:",
+    "milestones": [
+      {
+        "datetime": "2025-11",
+        "date": "November 2025 — nu",
+        "title": "Administratör för IT-införande",
+        "description": "Jag uppmärksammade ett underutnyttjat och kostsamt verktyg och erbjöd mig att hjälpa till med införandet. Efter att jag fått ett kontrakt uppnådde jag full användning i de berörda grupperna på ungefär 15 timmar."
+      },
+      {
+        "datetime": "2026-10",
+        "date": "Oktober 2026 — nu",
+        "title": "Fullstackutbildning på Lexicon — C#/.NET",
+        "description": "Jag började studera igen med fokus på utveckling. Genom att uppdatera mina kunskaper och lära mig en modern teknikstack siktar jag på en praktikplats och därefter en fast roll som utvecklare eller testare."
+      },
+      {
+        "datetime": "2024-07",
+        "date": "Juli 2024 — september 2026",
+        "title": "IT-administratör — första fasta anställningen",
+        "description": "Vårdcentralen erbjöd mig att komma tillbaka med fokus på IT-support och administration. Jag kombinerade studier och arbete och lyckades med båda."
+      },
+      {
+        "datetime": "2024-12",
+        "date": "December 2024 — juli 2025",
+        "title": "Utbildningspraktik på SAP",
+        "description": "Jag är intresserad av komplexa processer som kan automatiseras och digitaliseras. På SAP fick jag praktisk erfarenhet av att utveckla en intern app för att digitalisera en process."
+      },
+      {
+        "datetime": "2023-08",
+        "date": "Augusti 2023 — juli 2025",
+        "title": "Utbildning i mjukvaruutveckling med Java",
+        "description": "Jag bestämde mig för att bidra till bättre mjukvara och började en utbildning inom Javautveckling."
+      },
+      {
+        "datetime": "2022-11",
+        "date": "November 2022 — juni 2023",
+        "title": "Praktik på en vårdcentral",
+        "description": "Jag erbjöds en praktikplats när chefen såg potential i kombinationen av mina IT-kunskaper och administrativa erfarenhet. Den nya vårdcentralen saknade först andra administratörer, och jag blev snabbt ett stöd för både patienter och kollegor."
+      },
+      {
+        "datetime": "2019-06",
+        "date": "Juni 2019 — juni 2021",
+        "title": "Svenska studier",
+        "description": "Jag läste SFI och grundläggande svenska på Komvux."
+      },
+      {
+        "datetime": "2018-10",
+        "date": "Oktober 2018",
+        "title": "Flyttade till Sverige",
+        "description": "Efter en fantastisk upplevelse av den lokala kulturen under ett universitetsutbyte bestämde jag mig för att utmana mig själv och flytta till Sverige."
+      }
+    ]
+  }
+}
