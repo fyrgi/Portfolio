@@ -1,19 +1,37 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio and CV website created during a four-week course focused on AI-driven frontend development. The course included building four projects, which are showcased here alongside my experience and downloadable CV.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- English and Swedish interface, with translations stored in JSON files
+- Light and dark themes
+- Downloadable CV, currently available in English only
+- Responsive project cards with links to GitHub and live demos where available
 
-## React Compiler
+![alt text](image-2.png)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Development
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+The site was planned and developed step by step, starting with HTML, CSS, and JavaScript before evolving into a component-based React application. Language and theme preferences are managed with React context. SCSS is used for styling; exploring more of its capabilities is an area for future improvement.
 
-## Expanding the ESLint configuration
+Built with React, Vite, and SCSS.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![alt text](image-3.png)
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+![alt text](image.png)
+
+![alt text](image-1.png)
