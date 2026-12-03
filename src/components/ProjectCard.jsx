@@ -29,7 +29,7 @@ function ProjectImage({ image, title }) {
   return (
     <img
       className="project-card__image"
-      src={image}
+      src={image.startsWith("/") ? `${import.meta.env.BASE_URL}${image.slice(1)}` : image}
       alt={title}
       onError={() => setUnavailable(true)}
     />

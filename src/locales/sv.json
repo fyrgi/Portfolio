@@ -39,7 +39,7 @@
     "focusedProjects": [
         {
           "id": "1",
-          "image": "../../public/mycert1.png",
+          "image": "/mycert1.png",
           "link": "https://github.com/fyrgi/Inventory-Management-System",
           "liveDemo": "",
           "title": "MyCertificates",
@@ -53,7 +53,7 @@
         },
         {
           "id": "2",
-          "image": "../../public/coolfashion2.png",
+          "image": "/coolfashion2.png",
           "link": "https://github.com/fyrgi/online-shopping-using-agile",
           "liveDemo": "",
           "title": "Cool store",
@@ -68,7 +68,7 @@
         },
         {
           "id": "3",
-          "image": "../../public/tictactoe1.png",
+          "image": "/tictactoe1.png",
           "link": "https://github.com/fyrgi/tictactoe",
           "liveDemo": "https://fyrgi.github.io/tictactoe/",
           "title": "Tic Tac Toe",
@@ -82,7 +82,7 @@
         },
         {
           "id": "4",
-          "image": "../../public/ims1.png",
+          "image": "/ims1.png",
           "link": "https://github.com/fyrgi/Inventory-Management-System",
           "liveDemo": "",
           "title": "CLI - Lagerhanteringssystem",
